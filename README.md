@@ -93,6 +93,8 @@ app = gr.Interface(
 app.launch()
 ```
 # OUTPUT:
+<img width="1640" height="573" alt="Screenshot 2026-03-16 140407" src="https://github.com/user-attachments/assets/c4a455cb-2492-49c3-a38f-13447a6a901b" />
+
 
 # RESULT:
 A working Public Sector Helpdesk Chatbot is created that can respond to basic citizen queries through a simple web interface.
